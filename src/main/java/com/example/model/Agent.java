@@ -1,13 +1,12 @@
 package com.example.model;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 
 @Entity
 @Table(name = "agents")
 public class Agent {
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long Id;
     private String type;
 
